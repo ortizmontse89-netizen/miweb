@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+    margin: 0 ;}
+        nav { background-color: orangered;
+        display: flex; justify-content: space-around;padding: 10px;}
+
+        nav a {color: white;text-decoration: none; font-weight: bold;}
+        nav a:hover {color: fuchsia;}
+        header{background-image: url(pasteleria\ head.avif) ;
+        height: 300px;
+    display: flex;justify-content: center;align-items: center; background-size: cover;}
+    #caja-central {text-align: center; }
+    header h1 {color: red;text-shadow: 3px 3px 5px white;font-size: 3em;}
+    header h2 {color: purple;text-shadow: 2px 2px 4px black;}    
+    #contenedor-quienes {display: flex ; background-color: aquamarine;}
+    #contenedor-quienes h1 {color: darkorchid; padding: 10px;}
+    #contenedor-quienes p {padding: 10px; text-align: justify;}
+    #derecha {width: 50%;}
+    #izquierda {width: 50%; text-align: center;}
+    #izquierda img {width: 80%;}
+    .titulo {color: fuchsia;text-align: center;margin-top: 10px;margin-bottom: 10px;}
+    #quienes-somos {padding: 10px  ; background-color: aquamarine;}
+    
+    section#nuestros-dulces {background-color:aquamarine;padding: 20px;}
+    #contenedor-dulces {display: flex;flex-wrap: wrap;}
+    .dulces {width: 30%;text-align: center;color: indigo;}
+    .dulces img {width: 80%; border-radius: 50%;}
+    footer {background-color: pink;color: black;padding: 20px;display: flex;flex-wrap: wrap;}
+    footer #caja-superior {width: 100%; text-align: center;border-bottom: 2px solid rgb(198, 20, 20);padding: 10px;}
+    footer .caja-inferior {width: 33%; padding: 10px; justify-content: space-around;}
+    </style>
+</head>
+<body>
+    
+    <header>    
+        <div id="caja-central">
+        <h1>Pasteleria Encanto</h1>
+        <h2>Tu lo sueñas, nosotros lo hacemos</h2>
+        
+    </header>
+    <nav>
+    <a href="#">Inicio</a>
+    <a href="#">Quienes somos</a>
+    <a href="#">Catálogo</a>
+    <a href="#">Nuestras Tiendas</a>
+    </nav>
+    <section id="quienes-somos">
+        <h1 class="titulo">Quienes somos</h1>
+    </section id="quienes-somos">
+    <div id="contenedor-quienes">
+        
+        <div id="izquierda">
+            <img src="trabajo.jpg" alt="">
+        </div>
+         <div id="derecha">
+            <h1>Un equipo profesional a tu disposición</h1>
+            <p>Somos un equipo jóven, con ideas, ilusión, y muchas ganas de llevar a cabo cualquier proyecto
+                que se te ocurra. 
+                Nos encanta hacer tu evento especial, y convertir cualquier sueño dulce, en una realidad
+            </p>
+        </div>
+              </div>
+        <section id="nuestros-dulces">
+            <h1 class="titulo">Nuestros dulces</h1>
+            <div id="contenedor-dulces">
+                <div class="dulces">
+                    <img src="tartas-caseras-faciles.jpg" alt="">
+                    <p>Tartas</p>
+                </div>
+                 <div class="dulces">
+                    <img src="chocolate-chip-cookies-receta-facil.jpg" alt="">
+                    <p>Galletas</p>
+                </div>
+                 <div class="dulces">
+                    <img src="images.jpg" alt="">
+                    <p>Mesas dulces</p>
+                
+                </div>
+            </div>
+
+        </section>
+        <footer>
+        <p id="caja-superior">Contacte con nosotros. Nos adaptamos a tu idea</p>
+        <div class="caja-inferior">
+            <h2>Enlaces</h2>
+            <a href="#">Facebook</a>
+            <a href="#">Twitter</a>
+            <a href="#">Instagram</a>
+
+        </div>
+        <div class="caja-inferior">
+            <h2>Estamos en</h2>
+            <p>Avenida de los Institutos</p>
+            <p>13600 Alcázar de San Juan</p>
+
+        </div>
+          <div class="caja-inferior">
+            <h2>Email</h2>
+            <p>pasteleriaencanto@gmail.com</p>
+            
+
+        </div>
+        </footer>
+    
+</body>
+</html>
